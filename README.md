@@ -1,4 +1,42 @@
-## Hi there 👋
+# [Your chhhanger]
+
+### [Javasrip]
+
+[Im study computersince]
+
+---
+
+## About Me
+
+* **Name:** [chhanger]
+* **Major:** [computersince]
+* **Year:** [year1]
+* **Favorite App:** [visualcode]
+* **Interests:** [code]
+
+---
+
+## What I Am Learning
+
+Currently, I am learning:
+
+* **Git & GitHub**
+* **JavaScript Fundamentals**
+
+---
+
+## My Interests
+
+* [coding]
+* [javasrip]
+* []
+
+---
+
+## Contact
+
+* **Telegram:** @[vannchhanger]
+* **Email:** [vannchhanger@gmail.com]# chhanger## Hi there 👋
 
 <!--
 **erTheAnolystGit/erTheAnolystGit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
